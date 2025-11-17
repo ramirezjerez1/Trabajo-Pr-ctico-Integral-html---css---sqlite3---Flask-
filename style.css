@@ -1,0 +1,187 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background: white;
+    color: hwb(230 15% 54%);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    margin: 0 5px;
+    color: hwb(230 5% 75%);
+}
+
+nav a:hover {
+    background-color: #e0e0e0;
+}
+
+h2 {
+    text-align: center;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+h3 {
+    background: #aa98e972;
+    padding: 8px;
+    margin-top: 30px;
+}
+
+h4{
+    background: #aa98e972;
+    padding: 8px;
+    margin-top: 30px;
+}
+
+div {
+    margin-bottom: 20px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+
+.imagencentro {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.imagencentro img {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    border: 1px solid #aa98e972;
+    border-radius: 4px;
+}
+
+.imagencentro p {
+    margin-top: 8px;
+    font-style: italic;
+    color: #666;
+}
+
+
+.imagenes2 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.imagen-par {
+    text-align: center;
+    width: 400px; 
+}
+
+.imagen-par img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover;
+    border: 1px solid #aa98e972;
+    border-radius: 4px;
+}
+
+.imagen-par p {
+    margin-top: 8px;
+    font-style: italic;
+    color: #666;
+}
+
+
+.mapa {
+    text-align: center;
+    margin: 25px 0;
+    padding: 15px;
+    background-color: #aa98e972;
+    border-radius: 5px;
+}
+
+.mapa iframe {
+    border: 1px solid #aa98e972;
+    border-radius: 4px;
+}
+
+.enlace {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.enlace a {
+    color: #0a4580;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.enlace a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    nav ul {
+        gap: 5px;
+    }
+    
+    nav a {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+    
+    .imagencentro img {
+        width: 100%;
+        height: auto;
+        max-height: 250px;
+    }
+    
+    .imagen-par {
+        width: 100%;
+    }
+    
+    .imagen-par img {
+        height: 200px;
+    }
+    
+    .imagenes2 {
+        flex-direction: column;
+        align-items: center;
+    }
+}

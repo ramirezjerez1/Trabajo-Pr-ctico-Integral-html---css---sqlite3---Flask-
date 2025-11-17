@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Proyectos y Tareas</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <header>
+        <h1>Proyectos y Tareas Asignadas</h1>
+    </header>
+    <main>
+        <div class="bloque">
+            {% for row in rows %}        
+            <div>
+                <h2> Proyecto: {{ row.nombre_proyecto }} </h2>
+                <h3> Tarea: {{ row.nombre_tarea }} </h3>
+                <p>  Estado: {{ row.estado_tarea }} </p>
+                <p>  Descripción: {{ row.descripcion_tarea }} </p>
+                
+                <img src="{{ url_for('static', filename=row.imagen_tarea) }}" alt="Imagen de la Tarea" />
+            </div>
+            {% endfor %}
+        </div>
+    </main>
+    <footer>
+         </footer>
+</body>
+</html>
